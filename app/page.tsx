@@ -91,9 +91,8 @@ export default function MeetingPage() {
       <main className="workspace">
         <div className="intro">
           <h1>Что решили на встрече?</h1>
-          <p>
-            Вставьте расшифровку, чтобы выделить главное и собрать задачи
-            команды.
+          <p className="intro-hint">
+            Вставьте расшифровку, чтобы получить резюме и список задач.
           </p>
         </div>
         <div className="panels">
